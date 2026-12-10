@@ -51,10 +51,7 @@ Both shared services validate Core-issued JWTs — backends call either with the
 
 - Read our [Contributing Guide](../CONTRIBUTING.md) to learn how to contribute
 - Browse [good first issues](https://github.com/search?q=org%3Aaau-giraf+label%3A%22good+first+issue%22&type=issues) across all GIRAF repositories
-- Visit the [Project Wiki](https://aau-giraf.github.io/wiki/) for documentation and onboarding guides
 
 ## Resources
 
-- [Architecture Overview](https://aau-giraf.github.io/wiki/Architecture/) -- System design, tech stack, and architecture decisions
-- [Wiki](https://aau-giraf.github.io/wiki/) -- Documentation, architecture guides, and onboarding
 - [Website](https://giraf.cs.aau.dk) -- Project website
