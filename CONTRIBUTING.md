@@ -14,6 +14,8 @@ Thank you for your interest in contributing to GIRAF. We welcome contributions f
 5. **Open a Pull Request** against the default branch with a clear description
 6. **Address review feedback** — maintainers will review your PR
 
+For detailed workflow documentation, see the [Process section](https://aau-giraf.github.io/wiki/Process/) on the wiki.
+
 ## Per-Repo Setup
 
 Each repository uses slightly different tech stacks
@@ -23,6 +25,7 @@ Each repository uses slightly different tech stacks
 - [weekplanner](https://github.com/aau-giraf/weekplanner/blob/main/CONTRIBUTING.md) — .NET + Expo/React Native
 - [visual-tangible-artefacts](https://github.com/aau-giraf/visual-tangible-artefacts/blob/main/CONTRIBUTING.md) — .NET + Flutter
 - [foodplanner](https://github.com/aau-giraf/foodplanner/blob/main/CONTRIBUTING.md) — Flutter
+- [wiki](https://github.com/aau-giraf/wiki/blob/main/CONTRIBUTING.md) — MkDocs documentation
 
 ## Code of Conduct
 
